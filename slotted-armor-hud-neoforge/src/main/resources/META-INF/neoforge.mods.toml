@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="MIT"
+issueTrackerURL="https://github.com/poqli/armor-hud/issues"
+
+[[mods]]
+modId="slotted_armor_hud"
+version="2.0.0+26.3"
+displayName="Slotted Armor HUD"
+logoFile="icon.png"
+authors="BerdinskiyBear, poq"
+description="Adds an armor HUD that retains Minecraft's default appearance. Unofficial NeoForge port."
+
+[[dependencies.slotted_armor_hud]]
+modId="neoforge"
+type="required"
+versionRange="[26.3.0,)"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.slotted_armor_hud]]
+modId="minecraft"
+type="required"
+versionRange="[26.3,26.4)"
+ordering="NONE"
+side="CLIENT"
